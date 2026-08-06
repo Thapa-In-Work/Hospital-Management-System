@@ -1,55 +1,70 @@
-# Hospital Management System (PHP)
+# 🏥 Hospital Management System (PHP & MySQL)
 
-A simple hospital management system for managing doctors and patients, built with PHP + MySQL.
+> A lightweight, responsive web application designed for managing medical staff, patient records, and administrator account settings.
 
-## Project Structure
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-```
-├── index.php                  # Entry point (redirects to login or dashboard)
+---
+
+## 📌 Project Overview
+
+This project provides a complete administration interface for managing hospital records. Built with native PHP and MySQL, it features a clean layout, authentication mechanisms, dynamic search, and full CRUD capabilities for doctor and patient databases.
+
+---
+
+## ✨ Key Features
+
+### 🔑 Authentication & Security
+- **User Authentication:** Secure login, user registration, and session destruction on logout.
+- **Data Protection:** Built with Prepared Statements to prevent SQL injection vulnerabilities.
+- **Account Controls:** Ability to update credentials (email/password) or delete accounts from the settings page.
+
+### 📊 Admin Dashboard
+- **System Counters:** Quick overview cards for total doctors and patients.
+- **Activity Log:** Displays the latest user registrations and system updates.
+
+### 👨‍⚕️ Doctor & Patient Management
+- **Full CRUD:** Add, view, edit, and delete doctor and patient profiles.
+- **Dynamic Search:** Instantly filter records by name, department, or medical parameters.
+
+---
+
+## 🛠️ Tech Stack & Prerequisites
+
+| Layer | Technology |
+| :--- | :--- |
+| **Backend** | Native PHP 8.x |
+| **Database** | MySQL |
+| **Frontend** | HTML5, Custom CSS3 |
+| **Environment** | XAMPP / WAMP / LAMP (Apache Server) |
+
+---
+
+## 📁 Directory Structure
+
+```text
+├── index.php                 # Entry point (Redirects to auth or dashboard)
 ├── config/
-│   └── db.php                 # Database connection settings
+│   └── db.php                # MySQL database connection settings
 ├── includes/
-│   ├── init.php               # Session start + auth helper functions
-│   ├── header.php             # Shared admin layout (sidebar, nav, security check)
-│   └── footer.php             # Shared admin footer
+│   ├── init.php              # Session initialization & authentication helpers
+│   ├── header.php            # Shared layout header & navigation sidebar
+│   └── footer.php            # Shared layout footer
 ├── assets/
 │   └── css/
-│       ├── admin.css          # Styles for the admin panel
-│       └── auth.css           # Styles for login / signup pages
+│       ├── admin.css         # Stylesheet for administration panel
+│       └── auth.css          # Stylesheet for login & registration pages
 ├── auth/
-│   ├── login.php              # User login
-│   ├── signup.php             # User registration
-│   └── logout.php             # Log out
+│   ├── login.php             # User login page & handler
+│   ├── signup.php            # User registration page & handler
+│   └── logout.php            # Session destroy handler
 ├── admin/
-│   ├── dashboard.php          # Overview (counts + latest registrations)
-│   ├── doctors.php            # Doctor CRUD + search
-│   ├── patients.php           # Patient CRUD + search
-│   └── settings.php           # Account settings (email, password, delete)
-├── database/
-│   └── hospital_db.sql        # Database schema + default admin account
-└── README.md
-```
-
-## Setup
-
-1. Start **Apache** and **MySQL** in XAMPP.
-2. Import `database/hospital_db.sql` in phpMyAdmin (this creates the `hospital_db` database, tables, and a default admin account).
-3. Place this folder inside `C:\xampp\htdocs\`.
-4. Open `http://localhost/Hospital-Management-System-4real-main/` in your browser.
-
-## Default Login
-
-| Email           | Password  |
-|-----------------|-----------|
-| admin@edoc.com  | admin123  |
-
-You can also register a new account from the Sign Up page.
-
-## Features
-
-- Login / Signup / Logout
-- Dashboard with doctor & patient counts and latest registrations
-- Doctor management (add, edit, delete, search)
-- Patient management (add, edit, delete, search)
-- Account settings (update email, change password, delete account)
-- Prepared statements for database safety
+│   ├── dashboard.php         # Admin metrics & recent activity
+│   ├── doctors.php           # Doctor database CRUD & search interface
+│   ├── patients.php          # Patient database CRUD & search interface
+│   └── settings.php         # Account settings (Profile, Password, Deletion)
+└── database/
+    └── hospital_db.sql       # Database schema & seed data
