@@ -1,0 +1,73 @@
+/* ==========================================================
+   Hospital Management System - Auth Styles
+   Used by /auth/login.php and /auth/signup.php
+   ========================================================== */
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.auth-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 { margin-bottom: 5px; font-weight: 600; }
+.subtitle { margin-bottom: 30px; color: #6c757d; }
+
+.form-group { margin-bottom: 20px; text-align: left; }
+label { display: block; margin-bottom: 8px; font-weight: bold; }
+
+input[type="email"], input[type="password"], input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+.btn-primary:hover { background-color: #0056b3; }
+
+.auth-link { margin-top: 25px; font-size: 14px; }
+.auth-link a { color: #007bff; text-decoration: none; font-weight: bold; }
+
+.message-error {
+    color: #dc3545;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #f5c6cb;
+    background-color: #f8d7da;
+    border-radius: 4px;
+}
+.message-success {
+    color: #155724;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #c3e6cb;
+    background-color: #d4edda;
+    border-radius: 4px;
+}
